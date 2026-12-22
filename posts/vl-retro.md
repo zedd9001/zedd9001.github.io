@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Retro — VulnLab"
+title: "Retro - VulnLab"
 section: ctf
 date: 2025-11-28
 ---
@@ -85,7 +85,7 @@ PORT      STATE SERVICE       VERSION
 49708/tcp open  msrpc         Microsoft Windows RPC
 Service Info: Host: DC; OS: Windows; CPE: cpe:/o:microsoft:windows
 ```
-I added both dc.retro.vl and retro.vl to my `/etc/hosts` file so that the IP resolves to the domain controller’s hostname and the domain name
+I added both dc.retro.vl and retro.vl to my `/etc/hosts` file so that the IP resolves to the domain controller's hostname and the domain name
 # SMB enumeration
 I tried null based authentication, but that didn't work, then I tried guest authentication and it worked!
 ```
@@ -242,7 +242,7 @@ https://trustedsec.com/blog/diving-into-pre-created-computer-accounts < really f
 
 So, from that article: 
 
-> A pre created computer account with “**Assign this computer account as a pre-Windows 2000 computer**” checkmark enabled, will have the same password as the username but lowercase
+> A pre created computer account with "**Assign this computer account as a pre-Windows 2000 computer**" checkmark enabled, will have the same password as the username but lowercase
 > For instance, the computer account DavesLaptop$ would have the password daveslaptop
 
 

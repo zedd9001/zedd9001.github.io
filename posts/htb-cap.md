@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cap — HackTheBox"
+title: "Cap - HackTheBox"
 section: ctf
 date: 2025-10-29
 ---

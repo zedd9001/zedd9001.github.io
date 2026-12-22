@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Artificial — HackTheBox"
+title: "Artificial - HackTheBox"
 section: ctf
 date: 2025-10-30
 ---
@@ -130,7 +130,7 @@ app@artificial:~$ ^Z
 [1]+  Stopped                 nc -lvnp 4444
 root@zack:~# stty raw -echo; fg
 nc -lvnp 4444
-                 ‍reset
+                 reset
 reset: unknown terminal type unknown
 Terminal type? screen
 app@artificial:~$

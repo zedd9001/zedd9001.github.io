@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "Outbound — HackTheBox"
+title: "Outbound - HackTheBox"
 section: ctf
 date: 2025-11-23
 ---
 
 # Box intro 
-Outbound is an easy rated linux assumed-breached machine which with the starting credentials, we get access to the Roundcube webmail interface. From there, we enumerate the Roundcube version and find out that it is vulnerable to `CVE-2025–49113`, a post-authenticated PHP object deserialization vulnerability effectively giving us RCE. After getting a shell on the target. We find database credentials in the config file for the web server. Connecting to the `mysql` database and enumerating it, we find a session that belongs to Jacob user that when base64 decoded, we find an encrypted password. Using the `decrypt.sh` file in the webserver, we can decode it and get access to her Roundcube mail. From there, we get a mail containing credentials for jacob's account.  
+Outbound is an easy rated linux assumed-breached machine which with the starting credentials, we get access to the Roundcube webmail interface. From there, we enumerate the Roundcube version and find out that it is vulnerable to `CVE-2025-49113`, a post-authenticated PHP object deserialization vulnerability effectively giving us RCE. After getting a shell on the target. We find database credentials in the config file for the web server. Connecting to the `mysql` database and enumerating it, we find a session that belongs to Jacob user that when base64 decoded, we find an encrypted password. Using the `decrypt.sh` file in the webserver, we can decode it and get access to her Roundcube mail. From there, we get a mail containing credentials for jacob's account.  
   
 Getting SSH access as jacob, and a bit of enumeration, we find out that we can run the `below` monitoring utility with root privileges. That utility is vulnerable to `CVE-2025-27591` which then we can escalate our privileges to a new user with a root-level UID
 # Box info
@@ -68,7 +68,7 @@ Roundcube Webmail 1.6.10 vulnerabilities
 ```
 ![alt text](/assets/img/htb/outbound/google-search.png)  
 [Blog post](https://www.offsec.com/blog/cve-2025-49113/)
-> A critical vulnerability has been discovered in Roundcube Webmail (versions < 1.5.10 and 1.6.0–1.6.10) that allows authenticated users to perform remote code execution through a PHP object deserialization flaw triggered by improper validation of the _from parameter in program/actions/settings/upload.php. The flaw carries a CVSS 3.1 score of 9.9 (Critical)
+> A critical vulnerability has been discovered in Roundcube Webmail (versions < 1.5.10 and 1.6.0-1.6.10) that allows authenticated users to perform remote code execution through a PHP object deserialization flaw triggered by improper validation of the _from parameter in program/actions/settings/upload.php. The flaw carries a CVSS 3.1 score of 9.9 (Critical)
 
 Yooo RCE already? that's rare for a HTB machine lol
 I researched some more for some exploits

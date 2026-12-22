@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Friendly — HackMyVM"
+title: "Friendly - HackMyVM"
 section: ctf
 date: 2025-11-09
 ---
@@ -24,7 +24,7 @@ zack@blackarch~$ sudo arp-scan -l
 <  SNIP  >
 ```
 Machine IP: `192.168.100.45`  
-I will then add it to my `/etc/hosts` (a file that’s used to resolve IP addresses to domain names)    
+I will then add it to my `/etc/hosts` (a file that's used to resolve IP addresses to domain names)    
 We can use a single command to do this OR edit it via a text editor/or something else  
 The one liner I used:  
 ```

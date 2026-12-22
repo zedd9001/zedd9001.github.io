@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lo-Fi — TryHackMe"
+title: "Lo-Fi - TryHackMe"
 section: ctf
 date: 2025-11-07
 ---
@@ -20,7 +20,7 @@ Visiting one of the `Discography` sections, we can see something interesting in 
 ![alt text](/assets/img/thm/lofi/Discography.png)
 
 ## Potential LFI
-The `page` parameter looks like it’s used to include server-side PHP files, If the app doesn’t validate that input, it can be abused for Local File Inclusion (LFI) That means an attacker might read local files (or, in worse setups, turn that into RCE)  
+The `page` parameter looks like it's used to include server-side PHP files, If the app doesn't validate that input, it can be abused for Local File Inclusion (LFI) That means an attacker might read local files (or, in worse setups, turn that into RCE)  
 ```
 http://10.201.124.223/?page=relax.php 
 ```
